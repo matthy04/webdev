@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Create a new Project Runway account to access exclusive fashion deals and personalized shopping">
+    <title>Project Runway | Sign Up</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #121212;
+            margin: 0;
+            padding: 0;
+            color: #AAAAAA;
+        }
+        .header-bar {
+            background-color: #1f1f1f;
+            color: white;
+            padding: 10px 20px;
+            overflow: hidden;
+            border-bottom: 5px solid #FFD700;
+        }
+        .logo {
+            float: left;
+            font-size: 28px;
+            font-weight: bold;
+            text-transform: uppercase;
+            color: #FFD700;
+        }
+        .nav-links {
+            float: right;
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+        .nav-links li {
+            display: inline-block;
+            margin-left: 20px;
+        }
+        .nav-links a {
+            color: #AAAAAA;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .nav-links a:hover {
+            color: #FFD700;
+        }
+        input[type="text"]:focus,
+        input[type="email"]:focus,
+        input[type="password"]:focus {
+            outline: 3px solid #FFD700;
+            outline-offset: 2px;
+        }
+        .signup-button:focus {
+            outline: 3px solid #FFD700;
+            outline-offset: 2px;
+        }
+        .skip-link {
+            position: absolute;
+            top: -40px;
+            left: 0;
+            background: #FFD700;
+            color: #1f1f1f;
+            padding: 8px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .skip-link:focus {
+            top: 0;
+        }
+        .sr-only {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            padding: 0;
+            margin: -1px;
+            overflow: hidden;
+            clip: rect(0, 0, 0, 0);
+            white-space: nowrap;
+            border-width: 0;
+        }
+        .signup-container {
+            max-width: 500px;
+            margin: 60px auto;
+            padding: 40px;
+            background-color: #1f1f1f;
+            border: 3px solid #FFD700;
+            box-shadow: 0 0 20px rgba(255, 215, 0, 0.2);
+        }
+        .signup-container h1 {
+            color: #FFD700;
+            text-align: center;
+            margin-bottom: 30px;
+            font-size: 32px;
+        }
+        .form-group {
+            margin-bottom: 20px;
+        }
+        label {
+            display: block;
+            color: #AAAAAA;
+            margin-bottom: 8px;
+            font-weight: bold;
+        }
+        input[type="text"],
+        input[type="email"],
+        input[type="password"] {
+            width: 100%;
+            padding: 12px;
+            background-color: #333333;
+            border: 2px solid #444444;
+            color: #FFD700;
+            font-size: 16px;
+            box-sizing: border-box;
+        }
+        input[type="text"]:focus,
+        input[type="email"]:focus,
+        input[type="password"]:focus {
+            outline: 3px solid #FFD700;
+            outline-offset: 2px;
+            border-color: #FFD700;
+        }
+        .signup-button {
+            width: 100%;
+            padding: 15px;
+            background-color: #FFD700;
+            color: #1f1f1f;
+            border: none;
+            font-size: 18px;
+            font-weight: bold;
+            text-transform: uppercase;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+        .signup-button:hover {
+            background-color: #FFC700;
+        }
+        .login-link {
+            text-align: center;
+            margin-top: 30px;
+            color: #AAAAAA;
+        }
+        .login-link a {
+            color: #FFD700;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .login-link a:hover {
+            text-decoration: underline;
+        }
+        .footer {
+            background-color: #000000;
+            color: #FFD700;
+            text-align: center;
+            padding: 30px;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    <div class="header-bar">
+        <div class="logo"><a href="projectrunway.html" style="color: #FFD700; text-decoration: none;">PROJECT RUNWAY</a></div>
+        <ul class="nav-links">
+            <li><a href="index.html">HOME</a></li>
+            <li><a href="projectrunway.html">SHOP</a></li>
+            <li><a href="login.html">LOGIN</a></li>
+        </ul>
+    </div>
+
+    <main id="main-content" role="main">
+    <div class="signup-container">
+        <h1>SIGN UP</h1>
+        <form role="form" aria-label="Sign up form">
+            <div class="form-group">
+                <label for="name">Full Name <span aria-label="required">*</span></label>
+                <input 
+                    type="text" 
+                    id="name" 
+                    name="name" 
+                    placeholder="Enter your full name" 
+                    aria-required="true"
+                    aria-describedby="name-help"
+                    autocomplete="name"
+                    required>
+                <span id="name-help" class="sr-only">Enter your first and last name</span>
+            </div>
+            <div class="form-group">
+                <label for="email">Email Address <span aria-label="required">*</span></label>
+                <input 
+                    type="email" 
+                    id="email" 
+                    name="email" 
+                    placeholder="Enter your email" 
+                    aria-required="true"
+                    aria-describedby="email-help"
+                    autocomplete="email"
+                    required>
+                <span id="email-help" class="sr-only">Enter a valid email address for your account</span>
+            </div>
+            <div class="form-group">
+                <label for="password">Password <span aria-label="required">*</span></label>
+                <input 
+                    type="password" 
+                    id="password" 
+                    name="password" 
+                    placeholder="Create a password" 
+                    aria-required="true"
+                    aria-describedby="password-help"
+                    autocomplete="new-password"
+                    required>
+                <span id="password-help" class="sr-only">Create a strong password with at least 8 characters</span>
+            </div>
+            <div class="form-group">
+                <label for="confirm-password">Confirm Password <span aria-label="required">*</span></label>
+                <input 
+                    type="password" 
+                    id="confirm-password" 
+                    name="confirm-password" 
+                    placeholder="Confirm your password" 
+                    aria-required="true"
+                    aria-describedby="confirm-help"
+                    autocomplete="new-password"
+                    required>
+                <span id="confirm-help" class="sr-only">Re-enter your password to confirm</span>
+            </div>
+            <button 
+                type="submit" 
+                class="signup-button" 
+                onclick="handleSignup(event)"
+                aria-label="Create your account">
+                CREATE ACCOUNT
+            </button>
+        </form>
+        <div class="login-link">
+            Already have an account? <a href="login.html" aria-label="Login to your existing account">Login</a>
+        </div>
+    </div>
+    </main>
+
+    <div class="footer">
+        &copy; 2025 Project Runway E-Commerce System. All Rights Reserved.
+    </div>
+
+    <script>
+        function handleSignup(event) {
+            event.preventDefault();
+            // Redirect to login page after signup
+            window.location.href = 'login.html';
+        }
+    </script>
+</body>
+</html>

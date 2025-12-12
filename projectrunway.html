@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project Runway Shop - Gold Edition</title>
+    <style>
+        /* CSS part */
+        body {
+            font-family: Arial, sans-serif; /* Basic font remains */
+            background-color: white; /* White Background */
+            margin: 0;
+            padding: 0;
+            color: #FFD700; /* Gold Text */
+        }
+
+        /* --- HEADER STYLES --- */
+        .header-bar {
+            background-color: #1f1f1f; /* Dark Metallic Header */
+            color: white;
+            padding: 10px 20px;
+            overflow: hidden;
+            border-bottom: 5px solid #FFD700; /* Primary Gold Accent */
+        }
+        .logo {
+            float: left;
+            font-size: 28px;
+            font-weight: bold;
+            text-transform: uppercase;
+            color: #FFD700; /* Gold Logo */
+        }
+        .nav-links {
+            float: right;
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+        .nav-links li {
+            display: inline-block;
+            margin-left: 20px;
+        }
+        .nav-links a {
+            color: #FFD700; /* Gold Link Text */
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .nav-links li:last-child a {
+            background-color: #FFD700; /* Gold Cart Button */
+            color: #1f1f1f; /* Dark Text on Gold */
+            padding: 5px;
+        }
+
+        /* --- MAIN LAYOUT --- */
+        .container {
+            width: 80%; /* Fixed, non-responsive width */
+            margin: 20px auto;
+            overflow: hidden;
+        }
+        .sidebar {
+            float: left;
+            width: 250px;
+            background-color: #222222; /* Darker Gray Sidebar */
+            padding: 15px;
+            border: 1px dashed #444444; /* Subtle Metallic Border */
+            box-shadow: 0 0 10px rgba(255, 215, 0, 0.1); /* Subtle Gold Shadow */
+            margin-right: 20px;
+        }
+        .sidebar h2 {
+            color: #FFD700; /* Gold Sidebar Title */
+            text-decoration-color: #444444; /* Metallic Underline */
+        }
+        .product-grid {
+            float: left;
+            width: calc(100% - 290px); /* Manual width calculation */
+        }
+        .product-card {
+            background-color: #1f1f1f; /* Dark background for cards */
+            border: 3px solid #FFD700; /* Thick Gold border */
+            padding: 10px;
+            margin-bottom: 20px;
+            float: left;
+            width: 30%; /* Simple 3-column float layout */
+            margin-right: 3.33%;
+            min-height: 400px;
+            text-align: center;
+        }
+        .product-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border: 1px solid #444444; /* Metallic image border */
+        }
+        .product-card h3 {
+            color: #FFD700; /* Gold Product Title */
+            font-size: 18px;
+            margin-top: 5px;
+        }
+        .product-card p {
+            font-size: 14px;
+            color: #AAAAAA; /* Light gray description text */
+        }
+        .price {
+            font-size: 22px;
+            font-weight: bold;
+            color: #FFD700; /* Gold Price */
+            margin: 10px 0;
+        }
+        .buy-button {
+            background-color: #FFD700; /* Gold Button */
+            color: #1f1f1f; /* Dark Text on Gold */
+            border: none;
+            padding: 10px 15px;
+            cursor: pointer;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+        
+        /* Sidebar Filter Overrides */
+        .sidebar input[type="checkbox"] {
+            /* Basic styling for checkboxes (hard to customize without complex CSS) */
+            accent-color: #FFD700; 
+        }
+        .sidebar input[type="text"] {
+            background-color: #333333;
+            color: white;
+            border: 1px solid #444444 !important;
+        }
+        .sidebar span {
+            border: 1px solid #444444 !important;
+            color: white;
+        }
+        .sidebar span[style*="background-color: yellow"] {
+            background-color: #FFD700 !important; /* Active Size highlight */
+            color: #1f1f1f !important;
+            border: 3px solid #FFD700 !important;
+        }
+        .sidebar button {
+            background-color: #FFD700 !important;
+            color: #1f1f1f !important;
+        }
+
+        /* Clearfix for floats */
+        .product-grid::after, .container::after {
+            content: "";
+            display: table;
+            clear: both;
+        }
+
+        /* Footer */
+        .footer {
+            background-color: #000000;
+            color: #FFD700; /* Gold Footer Text */
+            text-align: center;
+            padding: 15px;
+            clear: both;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- This is the header bar -->
+    <div class="header-bar">
+        <div class="logo"><a href="projectrunway.html" style="color: #FFD700; text-decoration: none;">PROJECT RUNWAY</a></div>
+        <ul class="nav-links">
+            <li><a href="new-stuff.html">NEW STUFF</a></li>
+            <li><a href="all-items.html">ALL ITEMS</a></li>
+            <li><a href="brands.html">BRANDS</a></li>
+            <li><a href="about-us.html">ABOUT US</a></li>
+            <li><a href="contact-us.html">CONTACT US</a></li>
+            <li><a href="login.html">LOGIN</a></li>
+            <li><a href="signup.html" style="background-color: #FFD700; padding: 5px; color: #1f1f1f;">SIGN UP</a></li>
+            <li><a href="profile.html">MY ACCOUNT</a></li>
+            <li><a href="cart.html" style="background-color: #FFD700; padding: 5px; color: #1f1f1f;">CART [3]</a></li>
+        </ul>
+    </div>
+
+    <!-- This is the main part of the shop -->
+    <div class="container">
+
+        <div class="sidebar">
+            <h2 style="color: #FFD700; text-decoration: underline;">F.I.L.T.E.R.S</h2>
+
+            <!-- Filter Section 1: Category -->
+            <div style="margin-bottom: 15px; border-bottom: 1px dotted #444444; padding-bottom: 10px;">
+                <h3 style="font-weight: bold; margin-bottom: 5px;">ITEM TYPE:</h3>
+                <label><input type="checkbox"> Dresses</label><br>
+                <label><input type="checkbox" checked> Jackets</label><br>
+                <label><input type="checkbox"> Accessories</label><br>
+                <label><input type="checkbox"> Footwear</label>
+            </div>
+
+            <!-- Filter Section 2: Size -->
+            <div style="margin-bottom: 15px; border-bottom: 1px dotted #444444; padding-bottom: 10px;">
+                <h3 style="font-weight: bold; margin-bottom: 5px;">SIZE SELECT:</h3>
+                <div style="display: block;">
+                    <span style="border: 1px solid #444444; padding: 5px; margin-right: 5px;">XS</span>
+                    <!-- Updated colors for selected item -->
+                    <span style="border: 3px solid #FFD700; background-color: #FFD700; color: #1f1f1f; padding: 5px; margin-right: 5px; font-weight: bold;">S</span>
+                    <span style="border: 1px solid #444444; padding: 5px; margin-right: 5px;">M</span>
+                    <span style="border: 1px solid #444444; padding: 5px; margin-right: 5px;">L</span>
+                </div>
+            </div>
+            
+            <!-- Filter Section 3: Price Range (Very basic input) -->
+            <div style="margin-bottom: 20px;">
+                <h3 style="font-weight: bold; margin-bottom: 5px;">PRICE RANGE $$$</h3>
+                <input type="text" value="$100 - $2,500" style="width: 90%; padding: 5px; border: 1px solid #444444;">
+            </div>
+
+            <!-- Action Button -->
+            <button style="width: 100%; background-color: #FFD700; color: #1f1f1f; padding: 10px; border: none; font-size: 16px;" onclick="window.location.href='filters.html';">
+                CLICK TO APPLY FILTERS
+            </button>
+        </div>
+
+        <div class="product-grid">
+            <h1 style="font-size: 32px; color: #AAAAAA; border-bottom: 2px solid #444444; padding-bottom: 5px; margin-bottom: 20px;">OUR AWESOME CLOTHES</h1>
+
+            <!-- Product Card 1 -->
+            <div class="product-card">
+                <img src="https://placehold.co/600x400/121212/FFD700?text=GOLD+JACKET" alt="Modern Jacket">
+                <h3>THE MINIMALIST BLAZER</h3>
+                <p>Brand: VOGUE</p>
+                <p class="price">$1,499.99</p>
+                <button class="buy-button" onclick="viewProduct('Minimalist Blazer')">ADD TO CART NOW!</button>
+            </div>
+
+            <!-- Product Card 2 -->
+            <div class="product-card">
+                <img src="https://placehold.co/600x400/121212/FFD700?text=GOLD+HEELS" alt="Luxury Heels">
+                <h3>URBAN LEATHER HEELS</h3>
+                <p>Brand: STELLAR</p>
+                <p class="price">$899.00</p>
+                <button class="buy-button" onclick="viewProduct('Leather Heels')">ADD TO CART NOW!</button>
+            </div>
+
+            <!-- Product Card 3 -->
+            <div class="product-card">
+                <img src="sophia denim.jpg" alt="Denim Jacket">
+                <h3>CLASSIC CROPPED BLUE DENIM</h3>
+                <p>Brand: GAP</p>
+                <p class="price">$499.50</p>
+                <button class="buy-button" onclick="viewProduct('Denim')">ADD TO CART NOW!</button>
+            </div>
+
+            <!-- Product Card 4 -->
+            <div class="product-card">
+                <img src="Meret Manon for GAP.jpg" alt="Denim Bra-style top">
+                <h3>DENIM BRA-STYLE TOP</h3>
+                <p>Brand: GAP</p>
+                <p class="price">$2,950.00</p>
+                <button class="buy-button" onclick="viewProduct('Denim Bra-style')">ADD TO CART NOW!</button>
+            </div>
+            
+            <!-- Product Card 5 -->
+            <div class="product-card">
+                <img src="https://placehold.co/600x400/121212/FFD700?text=GOLD+BAG" alt="Designer Bag">
+                <h3>SIGNATURE HANDBAG</h3>
+                <p>Brand: CHIC</p>
+                <p class="price">$1,200.00</p>
+                <button class="buy-button" onclick="viewProduct('Handbag')">ADD TO CART NOW!</button>
+            </div>
+            
+            <!-- Product Card 6 -->
+            <div class="product-card">
+                <img src="https://placehold.co/600x400/121212/FFD700?text=GOLD+SCARF" alt="Wool Scarf">
+                <h3>CASHMERE WOOL SCARF</h3>
+                <p>Brand: COZY</p>
+                <p class="price">$250.99</p>
+                <button class="buy-button" onclick="viewProduct('Scarf')">ADD TO CART NOW!</button>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Footer -->
+    <div class="footer">
+        &copy; 2025 Project Runway E-Commerce System. All Rights Reserved (we think).
+    </div>
+
+    <script>
+        function viewProduct(productName) {
+            var encoded = encodeURIComponent(productName.toLowerCase().replace(/\s+/g, '-'));
+            window.location.href = 'product.html?item=' + encoded;
+        }
+    </script>
+</body>
+</html>

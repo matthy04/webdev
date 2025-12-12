@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project Runway | Filters</title>
+    <style>
+        body { font-family: Arial, sans-serif; background: #121212; color: #FFD700; margin: 0; padding: 0; }
+        .header-bar {
+            background-color: #1f1f1f;
+            color: white;
+            padding: 10px 20px;
+            overflow: hidden;
+            border-bottom: 5px solid #FFD700;
+        }
+        .logo {
+            float: left;
+            font-size: 28px;
+            font-weight: bold;
+            text-transform: uppercase;
+            color: #FFD700;
+        }
+        .logo a {
+            color: #FFD700;
+            text-decoration: none;
+        }
+        .nav-links {
+            float: right;
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+        .nav-links li {
+            display: inline-block;
+            margin-left: 20px;
+        }
+        .nav-links a {
+            color: #AAAAAA;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .nav-links a:hover {
+            color: #FFD700;
+        }
+        .nav-links li:last-child a {
+            background-color: #FFD700;
+            color: #1f1f1f;
+            padding: 5px;
+        }
+        .card { border: 2px solid #FFD700; padding: 40px; max-width: 600px; margin: 40px auto; text-align: center; }
+        p { color: #AAAAAA; }
+        button { margin-top: 20px; padding: 10px 20px; border: none; background: #FFD700; color: #121212; cursor: pointer; font-weight: bold; }
+    </style>
+</head>
+<body>
+    <div class="header-bar">
+        <div class="logo"><a href="projectrunway.html">PROJECT RUNWAY</a></div>
+        <ul class="nav-links">
+            <li><a href="new-stuff.html">NEW STUFF</a></li>
+            <li><a href="all-items.html">ALL ITEMS</a></li>
+            <li><a href="brands.html">BRANDS</a></li>
+            <li><a href="about-us.html">ABOUT US</a></li>
+            <li><a href="contact-us.html">CONTACT US</a></li>
+            <li><a href="login.html">LOGIN</a></li>
+            <li><a href="signup.html" style="background-color: #FFD700; padding: 5px; color: #1f1f1f;">SIGN UP</a></li>
+            <li><a href="profile.html">MY ACCOUNT</a></li>
+            <li><a href="cart.html" style="background-color: #FFD700; padding: 5px; color: #1f1f1f;">CART [3]</a></li>
+        </ul>
+    </div>
+    <div class="card">
+        <h1>Filters Applied</h1>
+        <p>This page represents your selected filter combination.</p>
+        <button onclick="window.location.href='projectrunway.html'">Back to Shop</button>
+    </div>
+</body>
+</html>
+
